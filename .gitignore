@@ -1,0 +1,8 @@
+# logs written by the game / CET
+*.log
+
+# vanilla script sources copied from <game>/tools/redmod/scripts (CDPR's, not ours to redistribute)
+reference/
+
+# CET creates a per-mod SQLite database next to init.lua at runtime
+db.sqlite3
